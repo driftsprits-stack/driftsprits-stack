@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**driftsprits-stack/driftsprits-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="./kurwa-tekst.gif" alt="KURWA" width="600" />
 
-Here are some ideas to get you started:
+  [GitHub](https://github.com/driftsprits-stack) · [Kerb Sense](https://driftsprits-stack.github.io/kerb-sense/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### projects
+
+**[Kerb Sense](https://driftsprits-stack.github.io/kerb-sense/)**
+
+**ChocoboFix** · `deprecated`
+
+**Bitumen Launcher**  
+Your Go To Arcade Mac Launcher.
+
+**GoyimSD**
+
+**Feudal Amps**
+
+**[and MORE!](https://github.com/driftsprits-stack?tab=repositories)**
+
+---
+
+### stats
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=driftsprits-stack&show_icons=true&theme=transparent&hide_border=true&title_color=ff4500&icon_color=ff4500" />
+
+  <img src="https://streak-stats.demolab.com?user=driftsprits-stack&theme=dark&hide_border=true&background=00000000&ring=FF4500&fire=FF4500" />
+
+</div>
