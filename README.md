@@ -29,8 +29,6 @@ Your Go To Arcade Mac Launcher.
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=driftsprits-stack&show_icons=true&theme=transparent&hide_border=true&title_color=ff4500&icon_color=ff4500" />
-
-  <img src="https://streak-stats.demolab.com?user=driftsprits-stack&theme=dark&hide_border=true&background=00000000&ring=FF4500&fire=FF4500" />
+  <img src="./assets/vfd-stats.gif" alt="DRIFTSPRITS-STACK GitHub statistics" width="1080" />
 
 </div>
